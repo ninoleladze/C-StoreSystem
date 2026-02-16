@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "Name": "apple",
+    "Category": "fruits",
+    "Description": "red",
+    "Price": 2,
+    "Stock": 203
+  },
+  {
+    "Id": 2,
+    "Name": "carrot",
+    "Category": "veg",
+    "Description": "orange",
+    "Price": 1.5,
+    "Stock": 206
+  },
+  {
+    "Id": 3,
+    "Name": "banana",
+    "Category": "fruits",
+    "Description": "yellow",
+    "Price": 2.56,
+    "Stock": 122
+  }
+]

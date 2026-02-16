@@ -1,0 +1,14 @@
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\bin\Debug\net8.0\StoreSystem.exe
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\bin\Debug\net8.0\StoreSystem.deps.json
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\bin\Debug\net8.0\StoreSystem.runtimeconfig.json
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\bin\Debug\net8.0\StoreSystem.dll
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\bin\Debug\net8.0\StoreSystem.pdb
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\obj\Debug\net8.0\StoreSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\obj\Debug\net8.0\StoreSystem.AssemblyInfoInputs.cache
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\obj\Debug\net8.0\StoreSystem.AssemblyInfo.cs
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\obj\Debug\net8.0\StoreSystem.csproj.CoreCompileInputs.cache
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\obj\Debug\net8.0\StoreSystem.dll
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\obj\Debug\net8.0\refint\StoreSystem.dll
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\obj\Debug\net8.0\StoreSystem.pdb
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\obj\Debug\net8.0\StoreSystem.genruntimeconfig.cache
+C:\Users\Home\source\repos\StoreSystem\StoreSystem\obj\Debug\net8.0\ref\StoreSystem.dll
